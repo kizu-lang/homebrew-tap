@@ -30,6 +30,6 @@ class Kgrep < Formula
   test do
     (testpath/"sample.txt").write("hello kizu\n")
     assert_match "hello kizu", shell_output("#{bin}/kgrep kizu #{testpath}/sample.txt")
-    assert_match "kgrep 0.1.1", shell_output("#{bin}/kgrep --version")
+    assert_match "kgrep 0.2.0", shell_output("#{bin}/kgrep --version")
   end
 end
