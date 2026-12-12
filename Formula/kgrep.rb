@@ -1,25 +1,25 @@
 class Kgrep < Formula
   desc "Pure-Kizu ripgrep-compatible fast text searcher (0 unsafe, 0 C, 0 PCRE2)"
   homepage "https://github.com/kizu-lang/kgrep"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kizu-lang/kgrep/releases/download/v0.1.1/kgrep-v0.1.1-darwin-arm64.tar.gz"
-      sha256 "f95cf34d2ec78539134cfc4dd8b3e6dc95ba2f1e1d209f48f8a569471c6dea1a"
+      url "https://github.com/kizu-lang/kgrep/releases/download/v0.2.0/kgrep-v0.2.0-darwin-arm64.tar.gz"
+      sha256 "b20e1421a9d05869eaee05cb8b371210713fe460ee29606629fdb82d5daaa4d2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/kizu-lang/kgrep/releases/download/v0.1.1/kgrep-v0.1.1-linux-amd64.tar.gz"
-      sha256 "5bd1325c8bf3e404abbf599d495d37dafeb9f1a777b755e07e1a366ec3481bfb"
+      url "https://github.com/kizu-lang/kgrep/releases/download/v0.2.0/kgrep-v0.2.0-linux-amd64.tar.gz"
+      sha256 "e76148819c4a8f4a8db32e3f1de0ff93c4ad831096d67be9c160caba93937ae6"
     end
 
     on_arm do
-      url "https://github.com/kizu-lang/kgrep/releases/download/v0.1.1/kgrep-v0.1.1-linux-arm64.tar.gz"
-      sha256 "36b07907ae70a6bb212e6d4c850481460d1e31d3929f363749cb57c3d8bf9493"
+      url "https://github.com/kizu-lang/kgrep/releases/download/v0.2.0/kgrep-v0.2.0-linux-arm64.tar.gz"
+      sha256 "8f990e5d1dfba03ea2f0815e99694b129b2709d6d0e2c51ba00114dc06368e2e"
     end
   end
 
